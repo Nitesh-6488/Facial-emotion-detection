@@ -1,0 +1,12 @@
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual Environment (if you use one)
+venv/
+env/
+.env
+
+# DeepFace weights (too large for Git)
+.deepface/
+*.h5
